@@ -1,0 +1,13 @@
+{
+  "name": "vibe-engineering",
+  "description": "Software engineering best practices for building real software with a coding agent: understand before acting, one rule in one place, dates and money done right, safe databases and APIs, tests with evidence, security, privacy, supply chain and releases. Any language, any stack.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Simone Elia",
+    "url": "https://github.com/Simooo45"
+  },
+  "homepage": "https://github.com/Simooo45/vibe-engineering",
+  "repository": "https://github.com/Simooo45/vibe-engineering",
+  "license": "MIT",
+  "keywords": ["engineering", "best-practices", "code-review", "security", "testing", "agentic-engineering"]
+}

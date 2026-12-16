@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "vibe-engineering",
+  "description": "Vibe engineering: ship real software with a coding agent, and stay accountable for it.",
+  "owner": {
+    "name": "Simone Elia",
+    "url": "https://github.com/Simooo45"
+  },
+  "plugins": [
+    {
+      "name": "vibe-engineering",
+      "source": "./",
+      "description": "Software engineering best practices for coding agents, from primary sources (OWASP, Google, Microsoft, react.dev, W3C, Twelve-Factor, DORA), with a review checklist."
+    }
+  ]
+}
